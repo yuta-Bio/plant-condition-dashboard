@@ -1,0 +1,17 @@
+{
+  "dictionary": "DICT_APRILTAG_36h11",
+  "dictionary_id": 20,
+  "count": 1,
+  "output_format": "svg",
+  "sheet": null,
+  "items": [
+    {
+      "plant_id": "plant-007",
+      "tag_id": 6,
+      "dictionary": "DICT_APRILTAG_36h11",
+      "dictionary_id": 20,
+      "image": "plant-007.svg",
+      "verified": true
+    }
+  ]
+}

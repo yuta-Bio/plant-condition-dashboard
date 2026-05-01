@@ -1,0 +1,11 @@
+[Unit]
+Description=Run plant camera capture daily at 09:00
+
+[Timer]
+OnCalendar=*-*-* 09:00:00
+Persistent=true
+AccuracySec=1min
+Unit=plant_camera_capture.service
+
+[Install]
+WantedBy=timers.target

@@ -1,0 +1,41 @@
+{
+  "count": 7,
+  "sheet": "qr_tag_sheet.png",
+  "items": [
+    {
+      "id": "plant-001",
+      "payload": "plant-001",
+      "image": "plant-001.png"
+    },
+    {
+      "id": "plant-002",
+      "payload": "plant-002",
+      "image": "plant-002.png"
+    },
+    {
+      "id": "plant-003",
+      "payload": "plant-003",
+      "image": "plant-003.png"
+    },
+    {
+      "id": "plant-004",
+      "payload": "plant-004",
+      "image": "plant-004.png"
+    },
+    {
+      "id": "plant-005",
+      "payload": "plant-005",
+      "image": "plant-005.png"
+    },
+    {
+      "id": "plant-006",
+      "payload": "plant-006",
+      "image": "plant-006.png"
+    },
+    {
+      "id": "plant-007",
+      "payload": "plant-007",
+      "image": "plant-007.png"
+    }
+  ]
+}

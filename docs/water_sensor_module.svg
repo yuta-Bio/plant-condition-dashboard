@@ -1,0 +1,362 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="100%" height="100%" viewBox="0 0 3069 1666" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:serif="http://www.serif.com/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;">
+    <g id="アートボード1" transform="matrix(0.987387,0,0,0.878099,0,-117.807638)">
+        <rect x="0" y="134.162" width="3107.544" height="1897.039" style="fill:none;"/>
+        <g transform="matrix(1.012774,0,0,1.138824,-39.69569,-281.793848)">
+            <path d="M1130.13,1371.591L1130.13,1759.583" style="fill:none;stroke:black;stroke-width:4.17px;"/>
+        </g>
+        <g transform="matrix(1.012774,0,0,1.138824,68.022654,-281.793848)">
+            <path d="M1130.13,1371.591L1130.13,1759.583" style="fill:none;stroke:black;stroke-width:4.17px;"/>
+        </g>
+        <g transform="matrix(1.012774,0,0,1.138824,-39.69569,-281.793848)">
+            <path d="M909.384,1371.591L909.384,1729.014" style="fill:none;stroke:black;stroke-width:4.17px;"/>
+        </g>
+        <g transform="matrix(0.489784,0,0,0.438884,322.13846,-13.4966)">
+            <rect x="253.5" y="502.187" width="747.157" height="422.572" style="fill:rgb(235,235,235);"/>
+        </g>
+        <g transform="matrix(0.872313,0,0,0.438884,1759.69247,250.749957)">
+            <path d="M1000.656,502.187L1150.282,702.995L1000.656,924.759L253.5,924.759L253.5,502.187L1000.656,502.187Z" style="fill:rgb(235,235,235);stroke:black;stroke-width:6.24px;"/>
+        </g>
+        <g transform="matrix(0.489784,0,0,0.438884,322.13846,652.119828)">
+            <rect x="253.5" y="502.187" width="747.157" height="422.572" style="fill:rgb(235,235,235);"/>
+        </g>
+        <g transform="matrix(0,-0.186749,0.195153,0,742.067685,1600.452917)">
+            <rect x="253.5" y="502.187" width="747.157" height="422.572" style="fill:rgb(235,235,235);"/>
+        </g>
+        <g transform="matrix(0,-0.250984,0.195153,0,965.63406,1609.048409)">
+            <rect x="253.5" y="502.187" width="747.157" height="422.572" style="fill:rgb(235,235,235);"/>
+        </g>
+        <g transform="matrix(0,-0.30611,0.195153,0,1073.352404,1664.21086)">
+            <rect x="253.5" y="502.187" width="747.157" height="422.572" style="fill:rgb(235,235,235);"/>
+        </g>
+        <g transform="matrix(0.539836,0,0,0.53407,247.664685,1132.698271)">
+            <rect x="253.5" y="502.187" width="747.157" height="422.572" style="fill:rgb(235,235,235);"/>
+        </g>
+        <g transform="matrix(0.781254,0,0,0.929346,2271.665637,693.026786)">
+            <rect x="253.5" y="502.187" width="747.157" height="422.572"/>
+        </g>
+        <g transform="matrix(0.965202,0,0,0.53407,1046.034037,1143.811409)">
+            <rect x="253.5" y="502.187" width="747.157" height="422.572" style="fill:rgb(13,202,242);"/>
+        </g>
+        <g transform="matrix(1.012774,0,0,1.138824,-207.696267,-569.641867)">
+            <g transform="matrix(50,0,0,50,953.52278,753.28084)">
+            </g>
+            <text x="700.569px" y="753.281px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:50px;">Solar panel</text>
+        </g>
+        <g transform="matrix(1.012774,0,0,1.138824,1466.333525,-314.893946)">
+            <text x="700.569px" y="753.281px" style="font-family:'MS-UIGothic', 'MS UI Gothic', sans-serif;font-size:50px;">水分センサー</text>
+        </g>
+        <g transform="matrix(1.012774,0,0,1.138824,-186.456695,95.974562)">
+            <text x="700.569px" y="753.281px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:50px;">Lipo</text>
+            <text x="808.992px" y="753.281px" style="font-family:'MS-UIGothic', 'MS UI Gothic', sans-serif;font-size:50px;">電池</text>
+        </g>
+        <g transform="matrix(0,-1.138824,1.012774,0,131.56777,2332.592768)">
+            <g transform="matrix(50,0,0,50,787.726882,753.28084)">
+            </g>
+            <text x="700.569px" y="753.281px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:50px;">1µF</text>
+        </g>
+        <g transform="matrix(0,-1.138824,1.012774,0,355.134144,2324.904955)">
+            <g transform="matrix(50,0,0,50,829.426101,753.28084)">
+            </g>
+            <text x="700.569px" y="753.281px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:50px;">0.1µF</text>
+        </g>
+        <g transform="matrix(0,-1.138824,1.012774,0,462.852488,2372.420809)">
+            <g transform="matrix(50,0,0,50,871.149734,753.28084)">
+            </g>
+            <text x="700.569px" y="753.281px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:50px;">1680µF</text>
+        </g>
+        <g transform="matrix(1.012774,0,0,1.138824,-308.877194,602.011177)">
+            <text x="773.896px" y="753.281px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:50px;">LDO 3.3V</text>
+            <text x="700.569px" y="803.281px" style="font-family:'MS-UIGothic', 'MS UI Gothic', sans-serif;font-size:50px;">電圧レギュレーター</text>
+        </g>
+        <g transform="matrix(1.012774,0,0,1.138824,747.721512,613.124315)">
+            <text x="692.854px" y="753.281px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:50px;">TPL51<tspan x="836.457px 864.265px " y="753.281px 753.281px ">10</tspan></text>
+            <text x="925.276px" y="753.281px" style="font-family:'MS-UIGothic', 'MS UI Gothic', sans-serif;font-size:50px;">タイマー</text>
+        </g>
+        <g transform="matrix(1.012774,0,0,1.138824,-639.686994,439.270588)">
+            <g transform="matrix(50,0,0,50,811.677077,753.28084)">
+            </g>
+            <text x="700.569px" y="753.281px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:50px;">GND</text>
+        </g>
+        <g transform="matrix(1.012774,0,0,1.138824,-463.220297,-673.782004)">
+            <g transform="matrix(50.204147,0,0,50.204147,1184.239137,917.119637)">
+            </g>
+            <text x="1154.921px" y="917.12px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:50.204px;">+</text>
+        </g>
+        <g transform="matrix(1.012774,0,0,1.138824,-463.220297,-8.165575)">
+            <g transform="matrix(50.204147,0,0,50.204147,1184.239137,917.119637)">
+            </g>
+            <text x="1154.921px" y="917.12px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:50.204px;">+</text>
+        </g>
+        <g transform="matrix(1.012774,0,0,1.138824,-474.082057,565.921239)">
+            <g transform="matrix(50.204147,0,0,50.204147,1205.124846,917.119637)">
+            </g>
+            <text x="1154.921px" y="917.12px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:50.204px;">IN</text>
+        </g>
+        <g transform="matrix(1.012774,0,0,1.138824,582.516648,541.91284)">
+            <g transform="matrix(50.204147,0,0,50.204147,1260.011118,917.119637)">
+            </g>
+            <text x="1154.921px" y="917.12px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:50.204px;">DR<tspan x="1226.525px " y="917.12px ">V</tspan></text>
+        </g>
+        <g transform="matrix(1.012774,0,0,1.138824,722.753761,541.91284)">
+            <g transform="matrix(50.204147,0,0,50.204147,1274.939987,917.119637)">
+            </g>
+            <text x="1154.921px" y="917.12px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:50.204px;">Done</text>
+        </g>
+        <g transform="matrix(1.012774,0,0,1.138824,-624.028319,565.921239)">
+            <g transform="matrix(50.204147,0,0,50.204147,1260.893612,917.119637)">
+            </g>
+            <text x="1154.921px" y="917.12px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:50.204px;">OUT</text>
+        </g>
+        <g transform="matrix(1.012774,0,0,1.138824,432.570387,541.91284)">
+            <g transform="matrix(50.204147,0,0,50.204147,1283.27466,917.119637)">
+            </g>
+            <text x="1154.921px" y="917.12px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:50.204px;">Delay</text>
+        </g>
+        <g transform="matrix(1.012774,0,0,1.138824,-890.907307,-797.355843)">
+            <g transform="matrix(50,0,0,50,1419.192817,1020.894718)">
+            </g>
+            <text x="1402.542px" y="1020.895px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:50px;">-</text>
+        </g>
+        <g transform="matrix(1.012774,0,0,1.138824,-890.907307,-131.739414)">
+            <g transform="matrix(50,0,0,50,1419.192817,1020.894718)">
+            </g>
+            <text x="1402.542px" y="1020.895px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:50px;">-</text>
+        </g>
+        <g transform="matrix(1.012774,0,0,1.138824,-1025.40021,448.268399)">
+            <g transform="matrix(50,0,0,50,1513.650825,1020.894718)">
+            </g>
+            <text x="1402.542px" y="1020.895px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:50px;">GND</text>
+        </g>
+        <g transform="matrix(1.012774,0,0,1.138824,1092.827062,363.496349)">
+            <g transform="matrix(50,0,0,50,1463.699653,1020.894718)">
+            </g>
+            <text x="1402.542px" y="1020.895px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:50px;fill:white;">A0</text>
+        </g>
+        <g transform="matrix(1.012774,0,0,1.138824,1234.503687,58.705453)">
+            <g transform="matrix(50,0,0,50,1513.650825,1020.894718)">
+            </g>
+            <text x="1402.542px" y="1020.895px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:50px;fill:white;">GND</text>
+        </g>
+        <g transform="matrix(1.012774,0,0,1.138824,592.602164,-530.207287)">
+            <g transform="matrix(50,0,0,50,1513.650825,1020.894718)">
+            </g>
+            <text x="1402.542px" y="1020.895px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:50px;">GND</text>
+        </g>
+        <g transform="matrix(1.012774,0,0,1.138824,772.203983,-530.207287)">
+            <g transform="matrix(50,0,0,50,1508.108833,1020.894718)">
+            </g>
+            <text x="1402.542px" y="1020.895px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:50px;">VCC</text>
+        </g>
+        <g transform="matrix(1.012774,0,0,1.138824,927.383757,-530.207287)">
+            <g transform="matrix(50,0,0,50,1541.434028,1020.894718)">
+            </g>
+            <text x="1402.542px" y="1020.895px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:50px;">AOUT</text>
+        </g>
+        <g transform="matrix(1.012774,0,0,1.138824,1413.653336,58.705453)">
+            <g transform="matrix(50,0,0,50,1505.398872,1020.894718)">
+            </g>
+            <text x="1402.542px" y="1020.895px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:50px;fill:white;">3.3V</text>
+        </g>
+        <g transform="matrix(1.012774,0,0,1.138824,1090.65118,58.705453)">
+            <g transform="matrix(50,0,0,50,1463.699653,1020.894718)">
+            </g>
+            <text x="1402.542px" y="1020.895px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:50px;fill:white;">5V</text>
+        </g>
+        <g transform="matrix(1.012774,0,0,1.138824,1232.683665,363.496349)">
+            <g transform="matrix(50,0,0,50,1463.699653,1020.894718)">
+            </g>
+            <text x="1402.542px" y="1020.895px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:50px;fill:white;">A1</text>
+        </g>
+        <g transform="matrix(1.012774,0,0,1.138824,31.198496,424.26)">
+            <g transform="matrix(50,0,0,50,1513.650825,1020.894718)">
+            </g>
+            <text x="1402.542px" y="1020.895px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:50px;">GND</text>
+        </g>
+        <g transform="matrix(1.012774,0,0,1.138824,-111.071038,424.26)">
+            <g transform="matrix(50,0,0,50,1508.108833,1020.894718)">
+            </g>
+            <text x="1402.542px" y="1020.895px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:50px;">VDD</text>
+        </g>
+        <g transform="matrix(1.012774,0,0,1.138824,7.18985,-321.645694)">
+            <rect x="1198.561" y="464.12" width="671.02" height="606.621" style="fill:rgb(230,146,236);"/>
+        </g>
+        <g transform="matrix(1.012774,0,0,1.138824,561.1562,-583.108372)">
+            <text x="880.476px" y="753.281px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:50px;">BQ25570</text>
+            <text x="700.569px" y="803.281px" style="font-family:'MS-UIGothic', 'MS UI Gothic', sans-serif;font-size:50px;">ソーラーパネル制御モジュール</text>
+        </g>
+        <g transform="matrix(1.012774,0,0,1.138824,594.650036,-429.850342)">
+            <g transform="matrix(50,0,0,50,850.568679,753.28084)">
+            </g>
+            <text x="700.569px" y="753.281px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:50px;">INPUT</text>
+        </g>
+        <g transform="matrix(1.012774,0,0,1.138824,594.650036,-354.432851)">
+            <g transform="matrix(50,0,0,50,850.568679,753.28084)">
+            </g>
+            <text x="700.569px" y="753.281px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:50px;">INPUT</text>
+        </g>
+        <g transform="matrix(1.012774,0,0,1.138824,594.650036,-269.342438)">
+            <g transform="matrix(50,0,0,50,794.098952,753.28084)">
+            </g>
+            <text x="700.569px" y="753.281px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:50px;">BA<tspan x="763.557px " y="753.281px ">T</tspan></text>
+        </g>
+        <g transform="matrix(1.012774,0,0,1.138824,1085.855503,-409.756088)">
+            <g transform="matrix(50,0,0,50,770.026687,753.28084)">
+            </g>
+            <text x="700.569px" y="753.281px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:50px;">EN</text>
+        </g>
+        <g transform="matrix(1.012774,0,0,1.138824,1017.043247,-316.146988)">
+            <g transform="matrix(50,0,0,50,833.967116,753.28084)">
+            </g>
+            <text x="700.569px" y="753.281px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:50px;">V_OK</text>
+        </g>
+        <g transform="matrix(1.012774,0,0,1.138824,1023.917055,-185.094247)">
+            <g transform="matrix(50,0,0,50,831.183913,753.28084)">
+            </g>
+            <text x="700.569px" y="753.281px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:50px;">V_EN</text>
+        </g>
+        <g transform="matrix(1.012774,0,0,1.138824,1042.214241,-66.002859)">
+            <g transform="matrix(50,0,0,50,811.677077,753.28084)">
+            </g>
+            <text x="700.569px" y="753.281px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:50px;">GND</text>
+        </g>
+        <g transform="matrix(1.012774,0,0,1.138824,594.650036,-198.495703)">
+            <g transform="matrix(50,0,0,50,794.098952,753.28084)">
+            </g>
+            <text x="700.569px" y="753.281px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:50px;">BA<tspan x="763.557px " y="753.281px ">T</tspan></text>
+        </g>
+        <g transform="matrix(1.012774,0,0,1.138824,595.663799,-100.383386)">
+            <g transform="matrix(50,0,0,50,906.110671,753.28084)">
+            </g>
+            <text x="700.569px" y="753.281px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:50px;">OUTPUT</text>
+        </g>
+        <g transform="matrix(1.012774,0,0,1.138824,595.663799,-31.82203)">
+            <g transform="matrix(50,0,0,50,906.110671,753.28084)">
+            </g>
+            <text x="700.569px" y="753.281px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:50px;">OUTPUT</text>
+        </g>
+        <g transform="matrix(1.012774,0,0,1.138824,75.371977,-616.324113)">
+            <g transform="matrix(50.204147,0,0,50.204147,1184.239137,917.119637)">
+            </g>
+            <text x="1154.921px" y="917.12px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:50.204px;">+</text>
+        </g>
+        <g transform="matrix(1.012774,0,0,1.138824,75.371977,-456.163749)">
+            <g transform="matrix(50.204147,0,0,50.204147,1184.239137,917.119637)">
+            </g>
+            <text x="1154.921px" y="917.12px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:50.204px;">+</text>
+        </g>
+        <g transform="matrix(1.012774,0,0,1.138824,75.371977,-287.218599)">
+            <g transform="matrix(50.204147,0,0,50.204147,1184.239137,917.119637)">
+            </g>
+            <text x="1154.921px" y="917.12px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:50.204px;">+</text>
+        </g>
+        <g transform="matrix(1.012774,0,0,1.138824,-169.010293,-664.48046)">
+            <g transform="matrix(50,0,0,50,1419.192817,1020.894718)">
+            </g>
+            <text x="1402.542px" y="1020.895px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:50px;">-</text>
+        </g>
+        <g transform="matrix(1.012774,0,0,1.138824,-169.010293,-508.890854)">
+            <g transform="matrix(50,0,0,50,1419.192817,1020.894718)">
+            </g>
+            <text x="1402.542px" y="1020.895px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:50px;">-</text>
+        </g>
+        <g transform="matrix(1.012774,0,0,1.138824,-169.010293,-342.231083)">
+            <g transform="matrix(50,0,0,50,1419.192817,1020.894718)">
+            </g>
+            <text x="1402.542px" y="1020.895px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:50px;">-</text>
+        </g>
+        <g transform="matrix(1.012774,0,0,1.138824,-39.69569,-281.793848)">
+            <path d="M751.397,1185.547L751.397,1277.887L985.944,1277.887" style="fill:none;stroke:rgb(230,26,26);stroke-width:4.17px;"/>
+        </g>
+        <g transform="matrix(1.012774,0,0,1.138824,-39.69569,-281.793848)">
+            <path d="M985.944,1277.887L985.944,745.589L1222.143,745.589" style="fill:none;stroke:rgb(230,26,26);stroke-width:4.17px;"/>
+        </g>
+        <g transform="matrix(1.012774,0,0,1.138824,-39.69569,-281.793848)">
+            <path d="M985.944,1277.887L985.944,1729.014L751.397,1729.014L751.397,1688.878" style="fill:none;stroke:rgb(230,26,26);stroke-width:4.17px;"/>
+        </g>
+        <g transform="matrix(1.012774,0,0,1.138824,-39.69569,-281.793848)">
+            <path d="M570.404,1192.987L570.404,1371.591L1575.615,1371.591" style="fill:none;stroke:black;stroke-width:4.17px;"/>
+        </g>
+        <g transform="matrix(1.012774,0,0,1.138824,-39.69569,-281.793848)">
+            <path d="M238.291,1371.591L570.404,1371.591" style="fill:none;stroke:black;stroke-width:4.17px;"/>
+        </g>
+        <g transform="matrix(1.012774,0,0,1.138824,-39.69569,-281.793848)">
+            <path d="M570.404,604.998L570.404,649.147L401.643,649.147L401.643,1371.591" style="fill:none;stroke:black;stroke-width:4.17px;"/>
+        </g>
+        <g transform="matrix(1.012774,0,0,1.138824,-39.69569,-281.793848)">
+            <path d="M1222.143,956.186L1222.143,1368.551" style="fill:none;stroke:black;stroke-width:4.17px;"/>
+        </g>
+        <g transform="matrix(1.012774,0,0,1.138824,-120.992612,-281.793848)">
+            <path d="M1302.414,809.834L1222.143,809.834L1222.143,1368.551" style="fill:none;stroke:black;stroke-width:4.17px;"/>
+        </g>
+        <g transform="matrix(1.012774,0,0,1.138824,-120.992612,-439.027816)">
+            <path d="M1302.414,809.834L1178.796,809.834L1178.796,1506.618" style="fill:none;stroke:black;stroke-width:4.17px;"/>
+        </g>
+        <g transform="matrix(1.012774,0,0,1.138824,-39.69569,-281.793848)">
+            <path d="M751.397,608.423L1222.143,608.423" style="fill:none;stroke:rgb(230,26,26);stroke-width:4.17px;"/>
+        </g>
+        <g transform="matrix(1.012774,0,0,1.138824,-39.69569,-281.793848)">
+            <path d="M483.584,1696.288L483.584,1728.346L357.229,1728.346L357.229,1371.591" style="fill:none;stroke:black;stroke-width:4.17px;"/>
+        </g>
+        <g transform="matrix(1.012774,0,0,1.138824,-39.69569,-281.793848)">
+            <path d="M633.534,1695.14L633.534,1759.583L1387.879,1759.583L1387.879,1695.14" style="fill:none;stroke:rgb(230,26,26);stroke-width:4.17px;"/>
+        </g>
+        <g transform="matrix(1.012774,0,0,1.138824,-39.69569,-281.793848)">
+            <path d="M1528.097,1695.14L1528.097,1864.817L1052.99,1864.817L1052.99,1371.591" style="fill:none;stroke:black;stroke-width:4.17px;"/>
+        </g>
+        <g transform="matrix(1.012774,0,0,1.138824,-39.69569,-281.793848)">
+            <path d="M1682.672,1695.14L1682.672,1945.917L285.949,1945.917L285.949,1371.591" style="fill:none;stroke:black;stroke-width:4.17px;"/>
+        </g>
+        <g transform="matrix(0.272228,-0,-0,0.219442,832.337688,1773.984937)">
+            <rect x="253.5" y="502.187" width="747.157" height="422.572" style="fill:rgb(235,235,235);"/>
+        </g>
+        <g transform="matrix(1.012774,0,0,1.138824,216.74197,1093.424484)">
+            <g transform="matrix(50,0,0,50,849.103835,753.28084)">
+            </g>
+            <text x="700.569px" y="753.281px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:50px;">1.1MΩ</text>
+        </g>
+        <g transform="matrix(1.012774,0,0,1.138824,-39.69569,-281.793848)">
+            <path d="M2889.843,1237.659L2889.843,1144.704L2132.418,1144.704L2132.418,1950.068L1823.373,1950.068L1823.373,1695.14" style="fill:none;stroke:rgb(230,26,26);stroke-width:4.17px;"/>
+        </g>
+        <g transform="matrix(1.012774,0,0,1.138824,-39.69569,-281.793848)">
+            <path d="M2723.488,1187.489L1532.389,1187.489L1532.389,1371.591" style="fill:none;stroke:black;stroke-width:4.17px;"/>
+        </g>
+        <g transform="matrix(1.012774,0,0,1.138824,-39.69569,-281.793848)">
+            <path d="M2723.488,1187.489L2723.488,1237.659" style="fill:none;stroke:black;stroke-width:4.17px;"/>
+        </g>
+        <g transform="matrix(1.012774,0,0,1.138824,-39.69569,-281.793848)">
+            <path d="M2080.242,836.302L2080.242,1101.197L1434.057,1101.197L1434.057,1371.591" style="fill:none;stroke:black;stroke-width:4.17px;"/>
+        </g>
+        <g transform="matrix(1.012774,0,0,1.138824,-39.69569,-281.793848)">
+            <path d="M2694.495,1639.016L2694.495,1791.532L1965.855,1791.532L1965.855,1695.14" style="fill:none;stroke:rgb(230,169,26);stroke-width:4.17px;"/>
+        </g>
+        <g transform="matrix(1.012774,0,0,1.138824,-39.69569,-281.793848)">
+            <path d="M2309.016,836.302L2309.016,1144.704" style="fill:none;stroke:rgb(230,26,26);stroke-width:4.17px;"/>
+        </g>
+        <g transform="matrix(1.012774,0,0,1.138824,82.249561,-281.793848)">
+            <path d="M2425.409,1639.016L2425.409,1695.206L2309.361,1695.206L2309.361,836.302" style="fill:none;stroke:rgb(230,169,26);stroke-width:4.17px;"/>
+        </g>
+        <g transform="matrix(0.272228,-0,-0,0.219442,2207.468423,1601.878623)">
+            <rect x="253.5" y="502.187" width="747.157" height="422.572" style="fill:rgb(235,235,235);"/>
+        </g>
+        <g transform="matrix(1.012774,0,0,1.138824,1591.872705,921.318171)">
+            <g transform="matrix(50,0,0,50,849.103835,753.28084)">
+            </g>
+            <text x="700.569px" y="753.281px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:50px;">1.0MΩ</text>
+        </g>
+        <g transform="matrix(1.012774,0,0,1.138824,-39.69569,-281.793848)">
+            <path d="M1932.32,926.171L1949.017,926.171L1949.017,1052.686L1361.949,1052.686L1361.949,1371.591" style="fill:none;stroke:black;stroke-width:4.17px;"/>
+        </g>
+        <g transform="matrix(1.012774,0,0,1.138824,-39.69569,-281.793848)">
+            <path d="M1930.913,620.498L1973.296,620.498L1973.296,1077.518L1398.445,1077.518L1398.445,1371.591" style="fill:none;stroke:black;stroke-width:4.17px;"/>
+        </g>
+        <g transform="matrix(1.226058,0,0,1.138824,-668.155009,-299.242238)">
+            <rect x="2594.793" y="1371.591" width="407.628" height="163.91" style="fill:white;stroke:black;stroke-width:3.75px;"/>
+        </g>
+        <g transform="matrix(1.012774,0,0,1.138824,1867.711135,488.449515)">
+            <text x="655.744px" y="753.281px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:50px;">Xiao BLE nRF52840</text>
+            <text x="810.823px" y="803.281px" style="font-family:'MS-UIGothic', 'MS UI Gothic', sans-serif;font-size:50px;">マイコン</text>
+        </g>
+    </g>
+</svg>

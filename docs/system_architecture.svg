@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="660" viewBox="0 0 1120 660" role="img" aria-labelledby="title desc">
+  <title id="title">Plant Condition Dashboard system architecture</title>
+  <desc id="desc">System diagram showing sensor nodes, Raspberry Pi services, optional desktop vision workflow, and browser dashboard access.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#2f3a45"/>
+    </marker>
+    <style>
+      .bg { fill: #f8faf9; }
+      .lane { fill: #ffffff; stroke: #d7e2dd; stroke-width: 2; rx: 18; }
+      .lane-title { font: 700 18px Arial, sans-serif; fill: #25332d; }
+      .node { stroke-width: 2; rx: 12; }
+      .node-text { font: 600 15px Arial, sans-serif; fill: #1f2933; }
+      .node-sub { font: 13px Arial, sans-serif; fill: #425466; }
+      .sensor { fill: #e6f6ec; stroke: #73b988; }
+      .pi { fill: #eef6ff; stroke: #6aa5d8; }
+      .data { fill: #fff7e8; stroke: #e5aa4f; }
+      .optional { fill: #f3edff; stroke: #9b7bd8; }
+      .user { fill: #f1f5f9; stroke: #8aa0b3; }
+      .arrow { stroke: #2f3a45; stroke-width: 2.4; fill: none; marker-end: url(#arrow); }
+      .arrow-soft { stroke: #6b7280; stroke-width: 2; fill: none; stroke-dasharray: 7 6; marker-end: url(#arrow); }
+      .label { font: 12px Arial, sans-serif; fill: #334155; }
+    </style>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="1120" height="660" rx="24"/>
+
+  <rect class="lane" x="30" y="40" width="250" height="250"/>
+  <text class="lane-title" x="55" y="76">Sensor nodes</text>
+
+  <rect class="lane" x="320" y="40" width="430" height="520"/>
+  <text class="lane-title" x="345" y="76">Raspberry Pi</text>
+
+  <rect class="lane" x="790" y="40" width="300" height="520"/>
+  <text class="lane-title" x="815" y="76">Optional desktop / vision</text>
+
+  <rect class="node sensor" x="70" y="125" width="170" height="88"/>
+  <text class="node-text" x="155" y="158" text-anchor="middle">XIAO nRF52840</text>
+  <text class="node-sub" x="155" y="181" text-anchor="middle">moisture sensor</text>
+  <text class="node-sub" x="155" y="200" text-anchor="middle">optional DHT20</text>
+
+  <rect class="node pi" x="370" y="105" width="160" height="82"/>
+  <text class="node-text" x="450" y="137" text-anchor="middle">receiver.py</text>
+  <text class="node-sub" x="450" y="160" text-anchor="middle">BLE scan / decode</text>
+
+  <rect class="node data" x="565" y="105" width="145" height="82"/>
+  <text class="node-text" x="637.5" y="137" text-anchor="middle">CSV log</text>
+  <text class="node-sub" x="637.5" y="160" text-anchor="middle">moisture history</text>
+
+  <rect class="node pi" x="370" y="260" width="160" height="82"/>
+  <text class="node-text" x="450" y="292" text-anchor="middle">camera_capture.py</text>
+  <text class="node-sub" x="450" y="315" text-anchor="middle">daily still image</text>
+
+  <rect class="node data" x="565" y="260" width="145" height="82"/>
+  <text class="node-text" x="637.5" y="292" text-anchor="middle">Camera files</text>
+  <text class="node-sub" x="637.5" y="315" text-anchor="middle">latest + history</text>
+
+  <rect class="node pi" x="455" y="430" width="170" height="84"/>
+  <text class="node-text" x="540" y="462" text-anchor="middle">dashboard.py</text>
+  <text class="node-sub" x="540" y="485" text-anchor="middle">web UI / API :8080</text>
+
+  <rect class="node optional" x="840" y="105" width="190" height="82"/>
+  <text class="node-text" x="935" y="137" text-anchor="middle">QR / AprilTag</text>
+  <text class="node-sub" x="935" y="160" text-anchor="middle">stable plant IDs</text>
+
+  <rect class="node optional" x="840" y="235" width="190" height="82"/>
+  <text class="node-text" x="935" y="267" text-anchor="middle">Windows hub</text>
+  <text class="node-sub" x="935" y="290" text-anchor="middle">sync + trigger</text>
+
+  <rect class="node optional" x="840" y="365" width="190" height="82"/>
+  <text class="node-text" x="935" y="397" text-anchor="middle">AprilTag + SAM3</text>
+  <text class="node-sub" x="935" y="420" text-anchor="middle">tracked crops</text>
+
+  <rect class="node data" x="840" y="490" width="190" height="82"/>
+  <text class="node-text" x="935" y="522" text-anchor="middle">plants/</text>
+  <text class="node-sub" x="935" y="545" text-anchor="middle">manifest + crops</text>
+
+  <rect class="node user" x="455" y="590" width="170" height="52"/>
+  <text class="node-text" x="540" y="622" text-anchor="middle">Phone / PC browser</text>
+
+  <path class="arrow" d="M 240 169 C 295 169, 315 146, 370 146"/>
+  <text class="label" x="282" y="139">BLE advertisement</text>
+
+  <path class="arrow" d="M 530 146 L 565 146"/>
+  <path class="arrow" d="M 637 187 C 637 300, 615 380, 570 430"/>
+
+  <path class="arrow" d="M 530 301 L 565 301"/>
+  <path class="arrow" d="M 637 342 C 637 380, 610 410, 575 430"/>
+
+  <path class="arrow-soft" d="M 710 301 C 760 320, 805 356, 840 388"/>
+  <path class="arrow-soft" d="M 935 187 L 935 365"/>
+  <path class="arrow-soft" d="M 935 317 L 935 365"/>
+  <path class="arrow-soft" d="M 935 447 L 935 490"/>
+  <path class="arrow-soft" d="M 840 531 C 750 540, 675 510, 625 483"/>
+
+  <path class="arrow" d="M 540 514 L 540 590"/>
+
+  <text class="label" x="53" y="258">Battery node sends short BLE payloads.</text>
+  <text class="label" x="345" y="548">Pi stores readings and serves the dashboard.</text>
+  <text class="label" x="815" y="610">Vision workflow is optional.</text>
+</svg>

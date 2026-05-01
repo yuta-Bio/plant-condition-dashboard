@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "plant-node-ble-receiver"
+version = "0.1.0"
+description = "BLE receiver gateway for a plant condition dashboard"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "bleak>=0.22.3",
+  "tzdata>=2024.1; platform_system == 'Windows'",
+  "tomli>=2.0.1; python_version < '3.11'",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0.0",
+  "ruff>=0.5.0",
+]
+
+[project.scripts]
+ble-receiver = "ble_receiver.main:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

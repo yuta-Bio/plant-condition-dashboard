@@ -1,0 +1,153 @@
+{
+  "dictionary": "DICT_APRILTAG_36h11",
+  "dictionary_id": 20,
+  "count": 18,
+  "output_format": "svg",
+  "sheet": null,
+  "items": [
+    {
+      "plant_id": "plant-026",
+      "tag_id": 25,
+      "dictionary": "DICT_APRILTAG_36h11",
+      "dictionary_id": 20,
+      "image": "plant-026.svg",
+      "verified": true
+    },
+    {
+      "plant_id": "plant-027",
+      "tag_id": 26,
+      "dictionary": "DICT_APRILTAG_36h11",
+      "dictionary_id": 20,
+      "image": "plant-027.svg",
+      "verified": true
+    },
+    {
+      "plant_id": "plant-028",
+      "tag_id": 27,
+      "dictionary": "DICT_APRILTAG_36h11",
+      "dictionary_id": 20,
+      "image": "plant-028.svg",
+      "verified": true
+    },
+    {
+      "plant_id": "plant-029",
+      "tag_id": 28,
+      "dictionary": "DICT_APRILTAG_36h11",
+      "dictionary_id": 20,
+      "image": "plant-029.svg",
+      "verified": true
+    },
+    {
+      "plant_id": "plant-030",
+      "tag_id": 29,
+      "dictionary": "DICT_APRILTAG_36h11",
+      "dictionary_id": 20,
+      "image": "plant-030.svg",
+      "verified": true
+    },
+    {
+      "plant_id": "plant-031",
+      "tag_id": 30,
+      "dictionary": "DICT_APRILTAG_36h11",
+      "dictionary_id": 20,
+      "image": "plant-031.svg",
+      "verified": true
+    },
+    {
+      "plant_id": "plant-032",
+      "tag_id": 31,
+      "dictionary": "DICT_APRILTAG_36h11",
+      "dictionary_id": 20,
+      "image": "plant-032.svg",
+      "verified": true
+    },
+    {
+      "plant_id": "plant-033",
+      "tag_id": 32,
+      "dictionary": "DICT_APRILTAG_36h11",
+      "dictionary_id": 20,
+      "image": "plant-033.svg",
+      "verified": true
+    },
+    {
+      "plant_id": "plant-034",
+      "tag_id": 33,
+      "dictionary": "DICT_APRILTAG_36h11",
+      "dictionary_id": 20,
+      "image": "plant-034.svg",
+      "verified": true
+    },
+    {
+      "plant_id": "plant-035",
+      "tag_id": 34,
+      "dictionary": "DICT_APRILTAG_36h11",
+      "dictionary_id": 20,
+      "image": "plant-035.svg",
+      "verified": true
+    },
+    {
+      "plant_id": "plant-036",
+      "tag_id": 35,
+      "dictionary": "DICT_APRILTAG_36h11",
+      "dictionary_id": 20,
+      "image": "plant-036.svg",
+      "verified": true
+    },
+    {
+      "plant_id": "plant-037",
+      "tag_id": 36,
+      "dictionary": "DICT_APRILTAG_36h11",
+      "dictionary_id": 20,
+      "image": "plant-037.svg",
+      "verified": true
+    },
+    {
+      "plant_id": "plant-038",
+      "tag_id": 37,
+      "dictionary": "DICT_APRILTAG_36h11",
+      "dictionary_id": 20,
+      "image": "plant-038.svg",
+      "verified": true
+    },
+    {
+      "plant_id": "plant-039",
+      "tag_id": 38,
+      "dictionary": "DICT_APRILTAG_36h11",
+      "dictionary_id": 20,
+      "image": "plant-039.svg",
+      "verified": true
+    },
+    {
+      "plant_id": "plant-040",
+      "tag_id": 39,
+      "dictionary": "DICT_APRILTAG_36h11",
+      "dictionary_id": 20,
+      "image": "plant-040.svg",
+      "verified": true
+    },
+    {
+      "plant_id": "plant-041",
+      "tag_id": 40,
+      "dictionary": "DICT_APRILTAG_36h11",
+      "dictionary_id": 20,
+      "image": "plant-041.svg",
+      "verified": true
+    },
+    {
+      "plant_id": "plant-042",
+      "tag_id": 41,
+      "dictionary": "DICT_APRILTAG_36h11",
+      "dictionary_id": 20,
+      "image": "plant-042.svg",
+      "verified": true
+    },
+    {
+      "plant_id": "plant-043",
+      "tag_id": 42,
+      "dictionary": "DICT_APRILTAG_36h11",
+      "dictionary_id": 20,
+      "image": "plant-043.svg",
+      "verified": true
+    }
+  ]
+}

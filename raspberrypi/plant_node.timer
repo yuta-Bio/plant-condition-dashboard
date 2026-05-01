@@ -1,0 +1,12 @@
+[Unit]
+Description=Run plant_node.service hourly
+
+[Timer]
+OnCalendar=hourly
+Persistent=true
+AccuracySec=1s
+Unit=plant_node.service
+
+[Install]
+WantedBy=timers.target
+

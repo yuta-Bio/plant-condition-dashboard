@@ -1,0 +1,21 @@
+[Unit]
+Description=Plant Node BLE receiver (continuous watch)
+After=bluetooth.target network-online.target
+Wants=bluetooth.target network-online.target
+
+[Service]
+Type=simple
+User=plant
+Group=plant
+PermissionsStartOnly=true
+WorkingDirectory=/opt/plant-condition-dashboard
+ExecStartPre=/usr/bin/install -d -o plant -g plant /var/lib/plant_node
+ExecStartPre=/usr/sbin/rfkill unblock bluetooth
+ExecStartPre=/usr/bin/hciconfig hci0 up
+ExecStartPre=/usr/bin/bluetoothctl power on
+ExecStart=/opt/plant-condition-dashboard/raspberrypi/.venv/bin/python /opt/plant-condition-dashboard/raspberrypi/receiver.py --continuous --loop-seconds 1 --device-name PNFAST1 --device-name PNFAST2 --csv /var/lib/plant_node/moisture_log.csv
+Restart=always
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target

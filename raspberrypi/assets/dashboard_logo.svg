@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 980" role="img" aria-labelledby="title desc">
+  <title id="title">植物鉢中の水分ロガー 自動水やり機の開発</title>
+  <desc id="desc">Plant moisture logger and automatic watering dashboard logo.</desc>
+  <rect width="980" height="980" fill="#ffffff"/>
+  <g transform="translate(112 44)">
+    <path d="M80 432c18-116 82-222 178-288" fill="none" stroke="#58b31f" stroke-width="14" stroke-linecap="round"/>
+    <path d="M602 86c120 8 213 106 213 228v326c0 80-37 155-100 204" fill="none" stroke="#1da0d8" stroke-width="14" stroke-linecap="round"/>
+    <path d="M80 432c0 214 173 387 387 387 102 0 195-39 264-104" fill="none" stroke="#58b31f" stroke-width="14" stroke-linecap="round"/>
+    <path d="M292 648c60 115 238 163 365 83 58-36 105-91 136-160 43 146-54 288-211 319-143 28-311-43-374-162z" fill="#1da8dc"/>
+    <path d="M378 300c-8-69 6-143 43-210 30-54 73-93 119-121 34 50 45 110 32 172-15 72-69 120-128 146-19 76-21 155-6 238" fill="#57b21d"/>
+    <path d="M418 296c24-91 48-144 86-192" fill="none" stroke="#ffffff" stroke-width="12" stroke-linecap="round"/>
+    <path d="M370 373c-71 18-154-6-213-58-35-31-58-68-78-112 67-22 143-13 202 26 48 31 74 80 89 144z" fill="#57b21d"/>
+    <path d="M129 292c93 14 157 57 218 118" fill="none" stroke="#ffffff" stroke-width="12" stroke-linecap="round"/>
+    <path d="M466 374c40-55 98-83 165-80 40 2 78 13 111 31-20 57-62 98-117 113-52 14-106 1-159-64z" fill="#57b21d"/>
+    <path d="M476 401c42-50 87-78 147-91" fill="none" stroke="#ffffff" stroke-width="12" stroke-linecap="round"/>
+    <path d="M114 590c-21-48-12-112 23-158 22-28 51-47 85-60 11 55 2 108-27 147-22 30-50 48-81 71z" fill="#57b21d"/>
+    <path d="M132 558c7-56 27-98 62-134" fill="none" stroke="#ffffff" stroke-width="12" stroke-linecap="round"/>
+    <path d="M245 462h130c-10 16-12 34-10 51h-112l30 279c13 91 94 159 187 159 93 0 174-68 187-159l30-279h-112c2-17 0-35-10-51h130c11 0 20 9 20 20v44c0 11-9 20-20 20h-18l-27 250c-15 110-109 192-221 192s-206-82-221-192l-27-250h-18c-11 0-20-9-20-20v-44c0-11 9-20 20-20z" fill="#405052"/>
+    <path d="M272 574h360l-22 203c-10 72-72 126-144 126s-134-54-144-126z" fill="#966731"/>
+    <path d="M287 574c78 20 79-31 132 0 50 30 78-22 135 0 53 21 73-20 93 2l-22 200c-10 71-72 124-144 124s-135-53-145-124z" fill="#9f7139"/>
+    <g fill="#bd8549">
+      <circle cx="324" cy="620" r="10"/><circle cx="374" cy="623" r="10"/><circle cx="423" cy="646" r="8"/><circle cx="347" cy="728" r="9"/><circle cx="434" cy="747" r="8"/><circle cx="535" cy="636" r="8"/><circle cx="589" cy="675" r="7"/><circle cx="612" cy="620" r="9"/><circle cx="359" cy="807" r="10"/><circle cx="507" cy="728" r="8"/><circle cx="579" cy="799" r="8"/>
+    </g>
+    <g fill="none" stroke="#ffffff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M330 668h70l48 45h34"/>
+      <circle cx="326" cy="668" r="14"/>
+      <path d="M332 714h116"/>
+      <circle cx="328" cy="714" r="14"/>
+      <path d="M598 668h-72l-48 45h-34"/>
+      <circle cx="602" cy="668" r="14"/>
+      <path d="M594 714h-116"/>
+      <circle cx="598" cy="714" r="14"/>
+    </g>
+    <g>
+      <rect x="400" y="460" width="92" height="145" rx="23" fill="#405052"/>
+      <path d="M420 605v98l25-36 25 36v-98" fill="#405052"/>
+      <rect x="429" y="488" width="38" height="38" rx="4" fill="none" stroke="#ffffff" stroke-width="7"/>
+      <g stroke="#ffffff" stroke-width="5" stroke-linecap="round">
+        <path d="M418 496h-9M418 513h-9M418 530h-9M448 477v-9M465 477v-9M478 496h9M478 513h9M478 530h9M448 536v9M465 536v9"/>
+      </g>
+      <circle cx="429" cy="574" r="10" fill="#61bc25"/>
+      <circle cx="463" cy="574" r="10" fill="#1ba4dc"/>
+    </g>
+    <g fill="#1ba4dc">
+      <path d="M446 710c28 47 37 66 37 85 0 22-17 39-37 39s-37-17-37-39c0-19 9-38 37-85z"/>
+      <circle cx="383" cy="746" r="13"/><circle cx="551" cy="746" r="13"/><circle cx="400" cy="802" r="12"/><circle cx="536" cy="807" r="12"/>
+      <path d="M734 370c13 23 17 36 17 49 0 14-11 25-25 25s-25-11-25-25c0-13 5-26 17-49z"/>
+      <path d="M789 370c13 23 17 36 17 49 0 14-11 25-25 25s-25-11-25-25c0-13 5-26 17-49z"/>
+      <path d="M844 370c13 23 17 36 17 49 0 14-11 25-25 25s-25-11-25-25c0-13 5-26 17-49z"/>
+    </g>
+    <g stroke="#1ba4dc" stroke-width="8" stroke-linecap="round" fill="none">
+      <path d="M741 272l-7 20M766 270v23M791 272l7 20M730 320l-9 28M766 319v38M803 320l10 28"/>
+      <path d="M819 564c27 20 45 52 45 89s-18 69-45 89"/>
+      <path d="M850 531c38 30 63 76 63 122s-25 92-63 122"/>
+      <path d="M786 620c12 8 19 20 19 33s-7 25-19 33"/>
+    </g>
+    <path d="M717 212h34v48h28v-48h18v48h42c52 0 94 42 94 94v214" fill="none" stroke="#405052" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="692" y="294" width="38" height="38" rx="3" fill="#405052"/>
+    <rect x="763" y="181" width="23" height="64" rx="2" fill="#405052"/>
+    <rect x="793" y="192" width="27" height="45" rx="2" fill="#405052"/>
+  </g>
+  <text x="490" y="820" text-anchor="middle" font-family="Yu Gothic, Hiragino Sans, sans-serif" font-size="70" font-weight="800" fill="#168b2c">植物鉢中の水分ロガー</text>
+  <text x="490" y="902" text-anchor="middle" font-family="Yu Gothic, Hiragino Sans, sans-serif" font-size="64" font-weight="800" fill="#0b7fc7">自動水やり機の開発</text>
+</svg>

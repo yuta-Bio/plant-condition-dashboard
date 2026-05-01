@@ -1,0 +1,14 @@
+[Unit]
+Description=Plant Node camera still capture
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=plant
+Group=plant
+PermissionsStartOnly=true
+WorkingDirectory=/opt/plant-condition-dashboard
+ExecStartPre=/usr/bin/install -d -o plant -g plant /var/lib/plant_node/camera /var/lib/plant_node/camera/history
+ExecStart=/usr/bin/python3 /opt/plant-condition-dashboard/raspberrypi/camera_capture.py --output /var/lib/plant_node/camera/plant_01_latest.jpg --metadata-output /var/lib/plant_node/camera/plant_01_latest.json --archive-dir /var/lib/plant_node/camera/history --hflip --vflip
+ExecStartPost=/usr/bin/python3 /opt/plant-condition-dashboard/raspberrypi/trigger_desktop_daily_capture.py

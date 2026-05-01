@@ -1,0 +1,15 @@
+[Unit]
+Description=Plant Node rapid camera capture for positioning
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=plant
+Group=plant
+PermissionsStartOnly=true
+WorkingDirectory=/opt/plant-condition-dashboard
+ExecStartPre=/usr/bin/install -d -o plant -g plant /var/lib/plant_node/camera
+ExecStart=/usr/bin/python3 /opt/plant-condition-dashboard/raspberrypi/camera_capture.py --continuous --output /var/lib/plant_node/camera/plant_01_latest.jpg --metadata-output /var/lib/plant_node/camera/plant_01_latest.json --delay-seconds 0.6 --interval-seconds 5.0 --width 1920 --height 1080 --hflip --vflip
+Restart=always
+RestartSec=1

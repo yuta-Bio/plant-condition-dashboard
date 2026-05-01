@@ -1,0 +1,14 @@
+[ble]
+device_name_or_address = "PNFAST1"
+service_uuid = "12345678-1234-5678-1234-56789abcdef0"
+moisture_char_uuid = "12345678-1234-5678-1234-56789abcdef1"
+scan_poll_seconds = 2.0
+read_timeout_seconds = 6.0
+total_timeout_seconds = 25.0
+max_attempts = 2
+# min_rssi = -90
+
+[logging]
+csv_path = "data/moisture_log.csv"
+event_gap_seconds = 1.0
+heartbeat_seconds = 15.0

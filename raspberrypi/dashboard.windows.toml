@@ -1,0 +1,46 @@
+[server]
+host = "0.0.0.0"
+port = 8080
+
+[data]
+csv_path = "gateway/data/moisture_log.csv"
+csv_fallback_paths = [
+  "gateway/data/moisture_log.raspi.csv",
+  "data/moisture_log.csv",
+]
+
+[data.remote_dashboard]
+url = "http://plant-pi.local:8080/api/latest"
+timeout_seconds = 15.0
+cache_seconds = 30.0
+
+[ui]
+title = "植物コンディションレポート"
+refresh_seconds = 2
+
+[tracked_plants]
+manifest_path = "plants/manifest.json"
+metadata_path = "plants/plant_metadata.json"
+
+[uploads]
+enabled = true
+root_dir = "plants"
+max_upload_mb = 40
+sam3_root = "C:/Web_image/sam3"
+sam3_checkpoint = "C:/Web_image/models/sam3/sam3.pt"
+
+[daily_capture_trigger]
+enabled = true
+task_name = "PlantNodeDailyTaggedCapture"
+allowed_remote_addrs = ["127.0.0.1", "::1"]
+
+[[plants]]
+id = "plant_01"
+name = "モンソニア・ペニクリナム"
+plant_image_path = "raspberrypi/assets/IMG_3251.jpg"
+capture_image_path = "plants/overview/latest.jpg"
+capture_history_dir = "plants/overview/history"
+capture_fallback_image_path = "raspberrypi/assets/IMG_3251.jpg"
+match_device_names = ["PNFAST1", "C8:8C:3D:0B:62:FE", "XIAO-nRF52840", "PLANT_NODE_01"]
+moisture_raw_min = 2175
+moisture_raw_max = 3410

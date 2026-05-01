@@ -1,0 +1,4 @@
+bleak>=0.22.3
+numpy>=1.26.4
+Pillow>=10.2.0
+tomli>=2.0.1; python_version < "3.11"

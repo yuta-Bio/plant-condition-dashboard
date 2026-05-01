@@ -1,0 +1,16 @@
+[Unit]
+Description=Plant Node Web Dashboard
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=plant
+Group=plant
+WorkingDirectory=/opt/plant-condition-dashboard
+ExecStart=/opt/plant-condition-dashboard/raspberrypi/.venv/bin/python /opt/plant-condition-dashboard/raspberrypi/dashboard.py --config /opt/plant-condition-dashboard/raspberrypi/dashboard.toml
+Restart=always
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target

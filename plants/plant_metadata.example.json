@@ -1,0 +1,18 @@
+{
+  "plants": [
+    {
+      "id": "plant-001",
+      "name": "Example plant 1",
+      "match_device_names": [
+        "PNFAST1"
+      ]
+    },
+    {
+      "id": "plant-002",
+      "name": "Example plant 2",
+      "match_device_names": [
+        "PNFAST2"
+      ]
+    }
+  ]
+}

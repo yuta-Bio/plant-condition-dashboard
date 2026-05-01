@@ -1,0 +1,4 @@
+# Optional dependencies for QR/AprilTag helpers and non-SAM image utilities.
+# SAM3 itself is installed from the upstream facebookresearch/sam3 repository.
+opencv-contrib-python>=4.9.0
+zxing-cpp>=2.2.0

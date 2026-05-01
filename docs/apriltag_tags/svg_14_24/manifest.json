@@ -1,0 +1,97 @@
+{
+  "dictionary": "DICT_APRILTAG_36h11",
+  "dictionary_id": 20,
+  "count": 11,
+  "output_format": "svg",
+  "sheet": null,
+  "items": [
+    {
+      "plant_id": "plant-015",
+      "tag_id": 14,
+      "dictionary": "DICT_APRILTAG_36h11",
+      "dictionary_id": 20,
+      "image": "plant-015.svg",
+      "verified": true
+    },
+    {
+      "plant_id": "plant-016",
+      "tag_id": 15,
+      "dictionary": "DICT_APRILTAG_36h11",
+      "dictionary_id": 20,
+      "image": "plant-016.svg",
+      "verified": true
+    },
+    {
+      "plant_id": "plant-017",
+      "tag_id": 16,
+      "dictionary": "DICT_APRILTAG_36h11",
+      "dictionary_id": 20,
+      "image": "plant-017.svg",
+      "verified": true
+    },
+    {
+      "plant_id": "plant-018",
+      "tag_id": 17,
+      "dictionary": "DICT_APRILTAG_36h11",
+      "dictionary_id": 20,
+      "image": "plant-018.svg",
+      "verified": true
+    },
+    {
+      "plant_id": "plant-019",
+      "tag_id": 18,
+      "dictionary": "DICT_APRILTAG_36h11",
+      "dictionary_id": 20,
+      "image": "plant-019.svg",
+      "verified": true
+    },
+    {
+      "plant_id": "plant-020",
+      "tag_id": 19,
+      "dictionary": "DICT_APRILTAG_36h11",
+      "dictionary_id": 20,
+      "image": "plant-020.svg",
+      "verified": true
+    },
+    {
+      "plant_id": "plant-021",
+      "tag_id": 20,
+      "dictionary": "DICT_APRILTAG_36h11",
+      "dictionary_id": 20,
+      "image": "plant-021.svg",
+      "verified": true
+    },
+    {
+      "plant_id": "plant-022",
+      "tag_id": 21,
+      "dictionary": "DICT_APRILTAG_36h11",
+      "dictionary_id": 20,
+      "image": "plant-022.svg",
+      "verified": true
+    },
+    {
+      "plant_id": "plant-023",
+      "tag_id": 22,
+      "dictionary": "DICT_APRILTAG_36h11",
+      "dictionary_id": 20,
+      "image": "plant-023.svg",
+      "verified": true
+    },
+    {
+      "plant_id": "plant-024",
+      "tag_id": 23,
+      "dictionary": "DICT_APRILTAG_36h11",
+      "dictionary_id": 20,
+      "image": "plant-024.svg",
+      "verified": true
+    },
+    {
+      "plant_id": "plant-025",
+      "tag_id": 24,
+      "dictionary": "DICT_APRILTAG_36h11",
+      "dictionary_id": 20,
+      "image": "plant-025.svg",
+      "verified": true
+    }
+  ]
+}
